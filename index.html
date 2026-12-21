@@ -1,128 +1,386 @@
 <!DOCTYPE html>
-<html lang="en"><head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>GAUTAM JHA TRADER</title>
-<script id="cfg">window.CFG=/*C*/{"tg":"https://t.me/+0n71bVhK84o0NjE1","adv":"https://t.me/srsagency","px":"1211701097862195","title":"Gautam Skills","auto":false,"secs":30,"th":{"a1":"#bae6fd","a2":"#38bdf8","a3":"#0369a1","bg":"#082f49"},"t":{"title":"Educlay Skill Learning Hub","btn":"JOIN FREE LEARNING COMMUNITY","b1":"Daily Educational  Market Updates","b2":"ProvenEducational Learning Content","advBy":"","advBtn":"Visit @ SRS Marketing Agency"},"l":{},"img":"data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/4gHYSUNDX1BST0ZJTEUAAQEAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADb/2wBDAAQDAwMDAgQDAwMEBAQFBgoGBgUFBgwICQcKDgwPDg4MDQ0PERYTDxAVEQ0NExoTFRcYGRkZDxIbHRsYHRYYGRj/2wBDAQQEBAYFBgsGBgsYEA0QGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBj/wAARCAFAAUADASIAAhEBAxEB/8QAHQABAAIDAQEBAQAAAAAAAAAAAAgJBQYHBAMBAv/EAFYQAAEDAwIDBAQGDAcNCQAAAAEAAgMEBQYHEQgSITFBUWETFCJxCTJSdIGRFRYYIzZCcqGisbKzMzc4U2J10SQlKFRVgoSSk5S0w9I0Q0ZjZXaVo8L/xAAbAQEAAgMBAQAAAAAAAAAAAAAAAwQBAgUGB//EADgRAQACAQIEBAQCBwkBAAAAAAABAgMEEQUSITEGE0FRFGGBkXGhIjKx0eHw8RUWMzQ1QkNyksH/2gAMAwEAAhEDEQA/AJ/IiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiLAZzU1NFpjkVZRzvgqILZUyRSsOzmPETiHA+IPVBntx4r9VTnD/AK7axZBxP4PZb5qTkdfbqu6xQ1FLPWudHKw77tcO8K2NAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERARE7EBFE/iH41sd0pvNTiGHW6LIcmg9moe+Talo3fJcW9XuHe0Ebd57lFd/H7r265esMmx9kO//ZxbwW7e8u3/ADoLWEUPNA+OrH9Qb1S4nqNb6fHb1UOEdPXQvPqdQ89jTzdY3HsG5IJ7wphBwIBHVB+rXs9G+leSt8bXUj/6nLkutmtOSab5lQWizUNuqIp6X07nVLHFwPO4bDYjp0XKLpxOZxd7FW2qptVmbDVwPp3uYx+4a9padva7diq19XjpbltPV53VeKNDpc1sOSZ5q9+iE/DZ7PFtp8f/AFqAfpK6kdiqYwrA7Zg2odmzC1VNTNWWqqZVwxz7FjnNO4DtgDspQ/dW57/kix/7N/8A1qP4/D7/AJIJ8Y8Nj1n7Jjoo4aR69ZXn2qFNjl2t9shppIZZC+nY9rt2t3Ha4qR6s48tcleavZ2uHcRw8QxTmwb7b7degiEgDcqPWrvGNpLpTWy2f12XI73FuH0NqLXiJw7pJT7LT5dT5KRfSFRVtXz4SDPp69xx7BLBQ0v4jaySWeT6SC0fmX1x/wCEhzanrm/bPgNkraXcB3qE0lPIB5FxcPzILIEXCNIOLXSfV6pjtVDcZLJfH7ctsuhbG6Q+Eb9+V/uB38l3cEEbhAREQEWtZvqBh+nOMSZBmd9pLTQsB2fO/Z0h+Sxva53kAVDjPfhG7NR1MlJp1hM1xDSQ2uu0voWO8xG3d31kIJ2IqyW/CNatibmdimJlnyPRzfr9Iux6S/CA2fMssteLZjhVRa6+4VEdLFVW6b00Jke4Nbu12zmjcjvKCaaIop8W/EtmuguR43Q4rbbRWR3SmmlmNfG9xaWOaBtyuHTqglYii/wjcRWY69nJ/trttpoxavQeh9Qje3m5+ffm5nH5IUoEBFDniZ40JtKs8iwnT2htl2ulKC66TVnM+KBxHsxN5XD2x2nw6BYzh04nNd9dtUGWhmOY3SWCj2lulwjp5fvTN+jGkv253dgHvPcgmyiIgIiICIiAiIgIiIC0vV3JqvDdCMtymg6VVutc9RCfB4YeU/Qdit0WDzHHKTMMAvOK1x2p7pRS0cju3lD2Fu/0b7oKPLDabnnmpFusjKoOuV6r2U/p6h3QySvA5nH3u3KsRg+Dp0y+0sUlRlWQOvvo/auDHRiIP27ouX4u/dzbqvzNMRyfSrVOtxu8RzUN3tNV7Erd2k8p3ZKw+B6EFWS8KfFjbdV7XT4Xmk8NDmVPGGse48sdya0fGbv2SeLe/tHkHPNFeANljz2pvWq9fSXWgoakigt9G48lWAfZllPaG/0B16dVOyGGOCBkMTQyNjQ1rWjYNA6ABf2iDlupGidi1KyGmu90ulfSS08HoA2m5NiOYu3O4PXquf3rhZxO3Y1cLjDkF3fJTU0kzWuEexLWEgH2ezopJLFZO0uwm8NHfRTD9AqG2nx3nmtXq5OfgWgz5Jy5cUTae89VSWmuoFxzXWbG8Or6Omp6a63KGilmh352Ne8Alu/Tf3qfw4TMOP8A4ivX1R/9KrO0Mdy8U+DHbfa/0v70K7QfFC1+Ewx/tRT4c4bP/DH5/vchwPQLHtP80iyW23i5VM8cT4hHUcnLs4bHsaCuvotB1rzxmmeguTZpuPTUNE80zSfjTO9iMf6zh9SlpjrSOWsbQ6Ok0WHR08vBXljuiRxo8VNwtNyqtI9Obi6mqGNMd5ulO/22bjrTxkdh2+M4dR2eKhjptpPnmr+WGzYVZ5q+YEOqKl55YacE/GkkPQd/me7dYex2i+6janUVopnvqrzfK9sYkkJJfLK/q5x95JKuc0f0oxzR7TGhxHHqeMGNgdV1fIA+qm29qR57+vYO4bBbrSImMfBt0xoY5My1GmFSRu+G1Uo5Gnw5nnc+/YL4Zb8G66OgkmwjUMzVLQSynu1MGtf5c8Z6fUrAUQUZZ7p1nOk2Zmx5haKq0XGI88Mm/sSAHo+KQdHDfvB6KenBhxTVuaSRaV6h1/p73HH/AHruUzvaq2NHWJ575AASD3gHvUh9edGbBrVpLW45c4ImXKNjpbbX8gL6acDpsfknsI7wVTnS1N+091KZUQukor1ZK/foSDHNE/qPrG3uQXvLSNWdTsf0j0suOa5FJvDSt5Yadp2fUzHoyNvmT39w3PcvfpzmFPn2lFgzKlaGx3WhiquQHfkc5o5m/Q7cfQq8/hCNSaq960W/Tukqj9jrHTNnniY72XVMo33cO8tZygflFBHfVfVzM9Z8/myLKK2SYueWUlDGT6KljJ6Rxt/We0ntXbtI+BLUjP7TDfMrrIsRtkwD4o6qIyVUjSO30YI5P84g+S23gM0Dt+VXaq1ZyuhjqaC2z+r2qnmbu2SoABdKQe0MBAHmfJWQgADYIIOu+DZw37H8rNSL2Krb+ENJEWb/AJO+/wCdczn4J9SdK9Z8SyO1VMGVWGnvVLJPPRsLJ6dgmaeZ8R7vEtJ2VlyICrs+Eq/DXA/mNT+8YrE1XZ8JV+GuB/Man94xBlPg1OzPx8z/AOYu68WPETSaK6cG2WWojfmF2jcyhi7fVmHoZ3DwHY0d59xUTuDPVPHtH9LNT8yyGUFkLKRlNShwD6qY+l5Y2+89p7huVGzULPcm1Y1OrssyCeSquVwm2jhbu5sbd9mRRjwHQAIPliWLZTqrqjR4/Z45rje7vUkue8lxJcd3yPPgOriVcbonpFj+i+lFFiNkjY+doEtdW8uz6ucj2nny7gO4ALkvB5w5R6R4EMsyWlb9uF4ia6UOAJooD1EI8HHoXfQO5SgQEREBERAREQEREBERAREQcP4ieG/GddsQPpBFb8npIz9j7qG9R3+jl+VGT9I33HnU/lmJZlpLqVNY75T1VnvltmD45GEsO4PsyRvHa07bghXoLjmv/D3i2umEuorgyOiv1Mwm3XZjN3wu7eR3e6MntH0jqg5PwncXNHqZR0+A6hVkNLl8TOSmq3kMZc2js8hLt2j8btHgpdqi7MsRyvSfVCrxu+Ry2692mcFskLyOo9pkkbh3HoQQraeFvVeo1e4crTf7nL6S8Uhdb7i75cse2z/85pa73koO0LHZAObE7mNt96SUfoFZFeG9jmxq4N8aaQfolBSroueTikwg+GQ0n79qu3b8UKkTSI8nFBhhPdkVJ/xDVd234oQfqi7x91c9PwhVEUTiGz3Sljk27xuXfrAUolw3i8w6qzXhGymhoIjLV0UbLlExo3LvQuD3AefKHIIAcD1tpLlxn48atrXeq09VUxA/zjYXAfVzE/QrcVSToNnzNMuIfF8yqHltJSVgZVEfzEgMcn1NcT9Cuuoa2luNtgr6GeOopqiNssUsbuZr2uG4II7QQUHoREQFThxc22jtfGXnEFE1rY5KxlQ5rewPkiY9/wCk4q3++Xm3Y7jldfbvVR0tBRQPqJ5pHcrWMaNySfcFSHqhmM2oms+R5k9rwbrXyTxsPUtYXbMb9DQ0ILTOCyrnquC3EzO4u9EaiJu/yWzvAVbXEzVzVvFzqBPOSXi8Sx9fBuzR+ZoVqXDjiFRg/C7huPVsJhq47eyeojI2LZJCZCD5jm2+hVwcbWGT4lxb3utLD6rfGR3OF22wJc0NeB7nNP1oJ/8AB5b6W38GWFimAHp6eSok273ulfuu5qIXABqXQ5DoPNgE9S0XXH53lsLjsX00ji5rh47OLmnw6eKl6gIiICrs+Eq/DXA/mNT+8YrE1XZ8JV+GuB/Man94xBBkSyiAwiR3oieYs36b7bb7ePapKcD9p05unEpTHOapguFPF6WyUk7R6GepB/GJ/GaOrW9592yzXCLoxjet2mWo+M3xjYatgpZbfcA3d9JNtJs4eLT2Ed4Ufc2wrL9IdUqnHb9DPbrzbZw+KaMlvNsd2Sxu7wdgQUF5g226L9UZOEjiWptYsMbjGTVLI80tkQEwcQ316IdBM0ePygO/r2FSbQEREBERAREQEREBERAWs53n+KabYZVZRmN2gt1upx8eQ+1I7uYxva5x7gFsy0fVbSvFdX9OqrEcrpS+CT75BUR9JaaUA8sjD4jw7CNwgjZp3x/YXk2rVwsmV277XMfme1lqucp5tu4+sbdGb9oI6DsPipPVuqOnNvx432szjH4rcGek9ZNfFylu2/T2uvuVVmrvCNq1pdd5n09kqckse5MN0tcTpRy/+ZGN3MP0beBXFmWDIpqoUUdnuUk/NsIW07y7fw5dkHW+K3VWw6v8RVbkuMRn7FQU8dDBO5nK6oEe+8hHbsSTtv12AU3Pg+cbuNl4Yqu610bo4rvdZKmmDvxo2tbHzDyLmu+pRX0K4LdQtRL9S3TNrbVYxjEb2vldVs9HU1Td9yyOM9Rv2cxAA81aRj9htWL4xQ49Y6OOkt1DC2np4IxsGMaNgEGSXjuw5rDWtPYYHj9Er2LzXBrn2qpY0EudE4ADvOxQUk6YHk4mcRd4ZFSf8S1XfjsVPeBaI6vUOvuO3Oq03yWKjgvtPNJO+gkDGsbO0lxO3QAdVcGPihB+r5VFPDV0ktNURtkilaWPY4bhzSNiCPDZfVEFPfFLoLctFtW6k0lNK/FrpI6otdVy+y0E7mFx7nN328xsV0rhg4zajTO1U+Cajx1NwxqL2aOuiHPPQj5Bb+PH5DqO7cdFYrnmA4rqVhNVimYWqK4W6oHVrxs6N3c9ju1rh3EKuHWLgO1ExC4VFz063yuyFxcyBhDayFvgWHYP28W/UgsLxbWPS7M7XHcMczuxVkT283L62xkjfJzHEOafIhefMNb9KMEtMlwyXO7JTNYNxCyqbLK/ybGzdxPuCpiu2F5pjtY6mvWMXm3TNOxbUUkkZ/OF9LLgec5NWNp7Fil7uUrjsBT0ckn5wNkEiOKDi/uGsFO/DMLhqLXiLX7zSSHlnuBHZzgfFZv1De/v8FhuEDQKv1Z1bpsgu1G9uJ2SZtRVTPZ7NTK07sgbv27kAu8APNbtotwE5tk1fTXjVN/2t2YOD3W9jw6snHyTtuIwfE9fJWL4hh+OYJiNJjGK2uC22ykZyRQQt297nHtc49pJ6lBnGtaxoa0AADYAdyjdxiaCzaxaTNumP0rZMosXNNSNHR1TEer4fedgW+Y81JJO1BRpp9qBl2kGp1LlGNzyUN0oZDHLBKCGyN32fFI3vB7CO73hWdaQ8Z+k2o1spqW+3WDFL+WgS0dyfyQuf3+jlPskeAOxWI4i+DLGtW62fLMQqYMeyuT2piW/3NWnb/vAOrXf0h9IKr9znhz1m0+rpYL9gl1fDGTtWUMJqYHjxD2b9PfsguLfnOGR0Zq35bY2wBvN6U10Qbt7+ZR61m43dMcBtNVb8MroMsyINLYo6R3NSwu8ZJR0IHg3ffyVXIs1+fP6sLZcXSb7ejEL99/dsulYFwy61ah18MVowm4UlLIRzV9zjNLAweJLwCfcASgsq4Rcxv8An3DTTZbk9c+sudfc6yWWR3YPvx2a0dzQNgB3AKMXwlX4a4H8xqf3jFMLh80qq9GtCLZgtfdIrlVU8ks808LCxnNI8uLW79SBvtv3+CiH8JHSVdVmmCGnppZQ2iqdzGwu2++M8EHu+DU7M/8A9D/5qkRxNcO1o1z0+caVsNJldvY51try3bm7zDIe9jvzHr4qPnwbdLU032/Cop5Yub1Tb0jC3f8AhPFT6QUX0dXmmj+rDaiL1qyZLY6vZzXAtdG9p6tI72kfQQfNW3cPGvNi1z0yju1M6KmvtG1sV0twPWKTb47e8sd1IP0Lm/F5wv0+rGNSZth9JHFmVvi3cxg2+yMTR/Bn+mPxT9Cr20rzrPtFdVqbKLHRV0NTTSehrKKWJ7WVEe+z4njby+ggFBdmi0/THUaw6p6b0GYY+6RsNSzaWmmG0lNKPjRvHiD9Y2K3BAREQEREBERAREQFpmqGX1eDaZXDJaGlhqpqYsDYpiQ08zw3rt71ua5TxF/yeL1+VD+9Yo8tprSZhR4nlti0mXJSdpiszH2fmiuqNz1Ost0rbnbaWjdRzMia2nLiHAt33O66iKWnbL6UQxh/yg0b/Wo6cJH4LZH87i/YKkitNNeb4q2t3VPD+oyajQY8uWd7TvvP1kRF4LtdbfZbTNc7pVxUlJA0vlmlds1oU0zs69rRWJtbs96KMWV8V0UNY+lw6xNqY2kgVde4tD/MMHXb3ke5Yyw8Wd3ZXNbkuNUktMTs6Sge5j2jyDiQfrCrzrMMTtu89fxXw6uTy+f67Tt90r9h4Bfq1zD8zsGcY8y8Y/XNqID0e09HxO+S9vcVlLtdrfZLRPc7rWRUlHA0vlmlOzWhWItExvHZ3qZ8d8cZa2ia99/R70UYsr4r2QVslJh9gZPG07et17i0O8wxvXb3n6FjLBxZ3Zla1mTY3SS0xOzpKB7mPaPHlcSD9YVedZhiduZwbeK+G1yeXz/XadksEUXMl4nrkzN4qTE6a3VVplEXJJUwvEoLtuZp2cACCduxblrfq/kOm90s1NZqO3zitgfLIaljnEEEAbbOHitvice0236Qk/vJopx5MtZma0mImYj37be7tskEMzeWWJjx4OaCF+xwxRM5Y42Mb4NAAUe67ijsNtxO3ObQOud7lpmSVMUB9HBDIRuW8x3J28AD71os/FhmklTzUths0Me/RjxI8/XzD9S1trMVekyjy+KuHY9v09/wjf8AgmCi4frHq9kOn1oxyqtFHQTvucTpJRUscQ3ZrD7Ozh8orSqniwmhxajFJj0dTeXR71T5CY4GO3PRrepPTbvCzfVY6WmtpTZ/Eeh0+W2LLaYmPl7/AIJSoolWjiyyCOuaL9jdBPSk+16o50TwPLmJB/MpF4TnmPZ/jzbrYKrna08ssLxyyQu+S4d36itsWemXpSUvD+O6PX25MN/0vaektqQgHtAKw2R5JZ8VsE15vtbHSUcI3c956k9waO0k+AUccl4sao1rosTxyEU4OwqLg4lzvPkaRt9aZM9Mf68t+IcZ0mg6Z7dfaOspQCjpRJ6QU8Qf8oMG6+4AHYor41xZVRrmRZbjsJgcdnVFvcQ5nnyOJ3+tSPx3JLPlOPw3mx1sdXRzDdsjD2HvBHaCPArOLPTLG9JZ4fxnSa/fyLbzHpPSWZXylpaecgzwRyEdhe0HZcD1n1uyfTrPKeyWagts8ElI2dzqlji7mLnDbo4dPZXyyLilx+10EMFmtsl4rzE0yvDvRU7XkAkA7Eu2PToPpWttTjrMxM9lfJ4i0OLJfFkvtNO/8PdIGKnggJMMMce/byNA3X1USLfxR5nccloaMWWzQwVFRHEQGyOcA5wB683b18FIXPtR8d06sDbhfZ3GSXpBSxbGWY+Q8PEnoFnHnpeJtWekN9Jx7R6rHfLS21ad5no3Jed1BROcXOpICT1JLB1UTrpxZ5PJXONnxu2U9MD7IqXPleR5lpaAtswjiltl1uUVuy+1C1OlcGNradxfECflA9Wjz6rSusxWnliVbF4q4dkyeXF9vnMTskTFBDA0thiZGD12a0BfRfGGVlRA2WJ7XseA5rmncEHsIK+ysvQxO4iIjIiIgIiICIiAuU8Rf8ni9flQ/vWLqy5TxF/yeL1+VD+9Yo8v6lvwlzeM/wCRzf8AWf2NE4SPwWyT53H+wVJEdijdwj/gtkfzyP8AYKkiotH/AINVLwv/AKZi+v7Zfh7FEbidzisumaU+CW+R4pKMNkqI2H+Fmd1aD5AEdPEqXJ+KVAjXCkqqfiDv7ZmmIzVDJI3OOwLXMbsd1Hr7TXHtHqoeMs+THoorTtadp/DukZpXobieMY3TVuQ2+lud7lYJJXVLQ9kBI35GtPTp2E962PMdH8Ay6zSU8tooaGr5SIqyijbE+M9x9no4eRUa4tAdX6iBk8LaZ8b2hzXNuAIIPYe1f19z3rJ/NQf/ACA/tWlbzFeWMXRycWstXB5EcOma7fPr8/1Xw05vN20h4gjj1wqD6q+qFBWMafYe0nZkgHlu0+4lbPxOZrcLrm9Ngdukf6pShkk0cZ/hpn9Wg+OwI2HiVzOu0/vlmzOO13m72eG5smjD4X1zXPBOxA6b9eo6LYdSibRxZT1N16QNuVNUEv7PR7Rnf8yrxNq4ppPSN/ycKuqz49Dk0sxNazeI6+kTvvH5Q7/pdoRi+MY5S1mQWunul7lYJJn1LBIyEkfFY09OnjtuTus/mWjWC5fZpad9kpKCs5T6Gso4WxPjd3b7DZw8iuhQPZLC2RhDmuAIIO+4K+pcB4rqRhpFeXbo+mY+EaOuCMEY45dvb891b91sFdi2oklguTA2po6xsT9ux2zhsR5EEH6V23iz6ZBi/wA0lP6TVpOt1ZS1vEtcH0jmuEc9PE8t+W1reb+xbvxaDe+4v80m/aauTMcmPLWPeHzeMNcOk1uOk9ItWI+lpfuhWhdpyPH48wzCF1RSzOcKShJLWvaDtzv26kEg7BSOo8Ew2gpmw0eJ2aGNvYG0cf69lj9JWNZohi4aAB9joun+at0XTw4a0pERD6BwbhWm0+lx8tImZiJmdt5neEXOLprWNxVjWhrWioAA7APva+vD5o7Ybjicea5PQR18tS93qtPON42Ma4jnLewkkHt7l/HF524t7qj/AJa61oSNuH7Gfm5/bcq9aVtqbc0b7Q4GHSYtR4gzebG8ViJ+u1YerKtJMEyqyPoqrH6KllLCI6mkhbFJEe4gtA39x6KLel1zuWmHEi3HaiZ3oJKw2uraOjZAXcrH7e8tI95U4Hdig1l4/wAMuo/9wQH9ONZ1VYpal477pfE+nx6XJp9VhjlvzbdOjKa95TdM31nZhttkL6WhnZRwwA7NkncQHOP0nl9wXe8A0VwjD7HA2st9DdboWAz1dWxsm7u8Ma7o0fRuojZlabkNb7xZyRBWy3WRjC9/KAXybtPN3DYjqt1+591jLR96gPvuA/tVfHkt5lrTTmnf7ODodbl+Mzai2mnLbf8A8/LtKQeoGieEZhZJvU7bRWq6BpMFXSMbGObuD2jo5vj3rhGgWVXTCNZJMKujnspa6d1JLCT0jnbuGuHvI5fPceC8f3Pmse3WKD/fx/asRiWGXO062WakrbxaPX6a5xCWEVofJzB4JHTtPRZva05K3inLO7fWarLOsw6mmmnFbf6T+UNl4qv44qP+rY/3j1uuiugViqsUpMpzOk9enrWCWnonuIjjjPxS4D4xPbt2AELSuKr+OOi/q2P9t6lpizWtwq0NaAGiih2A7vYCkxYq3z3taOzp8O4fh1XGdTbNG/LPSJ7dXwpcLxOhZG2kxizwCPYs5KOMEEd++yiXxOSXB2t7Y6/0gomUcXq/hynfmI899/zKahOy5Hno0h1Grm4hfL7QfZqOY08AhlDaiGXfblHTrue49FY1OLzMfLE7O34g4dXPpPJxzFJmY27RE7ejy6YQaIV2NU9HjMFkqKgxgSx10bHVTnbdeYP6k7+HRc+4g9JKKmZa7vg2Lz+s1Er46qG3QFzCNtw7laPZO/TosDk3C7mNplNRi1yprtC08zGud6CZv1+yT9K1+26i6v6UXmOivLrh6Fp60N1BkjeP6Dz+tpVXJk/R5M1No94eY1mq5dP8JxHTeXHaLVjt84/qlBokL3HojZqbIKeogrYGvhMdQwteGteQ3cHr2ALoq1DTvOLdqDhEGQW9joS4mOencdzFIO1pPeO8HwIW3ro025Y2e+4dFI02OMduau0bT7iIi2XRERAREQEREBcp4i/5PN6/Kh/esXVlgctxW1Zli9Rj97bK6iqOX0jYnljvZcHDqPMLTJE2rMR6qfEMFtRpsmGne0TH3RL0M1ex3Tay3WkvdJXTPq5mSxmmY1wADSDvuQus/dWYD/ku9/7Jn/Usn9zJpb/itz/31y/fuY9LP8Uun++uVLHj1OOsVrttDyWi0PHtJhrgxTTlj+fZjouKjA5p2Qi2XoF7g0femdpP5S8fEPpZVZfZ6fMcep3TXGji5Z6do9qaHtBaO9zdz07wVnY+GfS6OZkjKS58zHBw3rHdo7F2BkTWRCNvxWjZTxivkpNc230dTHw/W63BkwcUmu07bcvpPuiFphxF1OI2WPG8ut9TX0lMPRwTxEemiaOnI4O2DgO7rutvv3FjZGUD245jddNUkEMkrXNZG0+JDSSfd0XUMq0W07y+ufXXSxMjq3nd9RSPML3nxPL0J94WJtvDrpZbJhN9g5a1w67VdQ+Rv+ruAVFGPUVjki0be/q59OH8dwV+HxZq8sdpnvt9pn9rgGj+JX7UvWcZjeY3yUVPVeu1dS9pDJJAeZrGnv67dnYAuo8R2lNZkdHFmWP0zp66ki9FV08Y3dLENyHAd5buenePcu92620Fqt8dDbaOCkpoxyshhYGNaPIBestBGykrpaxjmluu69p/DWGmitpctt5tO8z8/kiDppxI1eK2GHHsuttRcKemaIoKmEgTMaOnK4O25tu4779yz2Y8VVNUWWWlw2zVMNZI0gVddy7R+bWtJ3Pv6Lr2T6LadZZXPrbpj8bKuQ8z6ikeYHPPieXofqWPsvD9pfZaxtXDYTVyNO7RWzOmaD48p6fWFHGLUVjki0be/qoV4bxzHT4amavJ239dvtv/AD3QjjfWS5LTVNeZnTzztmc+UHmfzO35uvbvvvuu+cWh/v7i/wA0l/aau0ZFofgeUZV9sNzpKsVm0YAgnMbAGABuzR0HYFkM40oxLUKpop8khqpH0bHRxGCcx7BxBO+3b2BaRorRjvTfup4vC+rx6XPg3iZtNdp/Cd+r06TfxI4v/V0P7K3JY2xWeix7HKOyW5r20lHE2GIPdzENA2G571kl0KxtEQ91pcc4sNMdu8REfaEXeL47fat/pH/4XW9CTvw+4z83P7blkc80xxbUUUX2yR1T/UuYxegmMe3Ntvvt29gWdxrHLbimLUmP2lsjaKkZyRCR/O4Dcnqe/tUFMVoyzee0w4ul4ZmxcVy6y23JaNo9/T9zLuHTdQcy8f4ZU/8AX9Of0o1OQ9QuZ3bQ/Brznz8wq4q4XN9QypLo6gtZzs22PLt/RCajFOSI29JZ8Q8Mza+mKuHbett539nLuI/SmurK77f8ep3zPDA24QRDdw26CUAdT06H3ArG6ecTn2GsMNnzW31Va6BoZFXU2xe9o6Dna4jc+YPVSsMbXR8pAII6g9d1zXI9B9NMmr31tZYvVah5LnyUUhh5ie0lo6b/AELS+nvF5yYZ237x6Kms4JqsOpnV8NvFbW7xPaXMMo4rqOS1zQYnj9U2qeC1lVXua1sfmGt33PluFrPDrgV2yDUY59doZW0VI98sc0rdvWKh2/UeIG5JPjsu4Wfh90us87Zo8f8AXHt6g1szpR/qk7fmXS6emp6SlZT0sMcMTBysjjaGtaPAALFcGS94tmnt6Q00/BdbqdRTUcSyRPJ1iI/pCHPFUdtZKP8AqyP9t6ltjH4G2j5nD+wFqma6OYXn9+jvGQwVj6pkIgaYagxjlBJHQe8reqKjhobfBRQbiKCNsTN+p2aNh+pS4sU1yXtPqvcN4bm02u1Gpvty37fxeh3YoTav2DINOdfH5jTU5fTT1ouFHUOYTHz78zmO8wd+neD0U2l4LrZ7Ze7ZJbrvQU1bSyjZ8M7A9p+grOfD5tdt9pWONcK/tHDFYty2rO8T83BLVxZYxJQs+zGPXOCq5fbFMWSRk/0SSDt9C5rq9rjFqRZocestgdT0npWyGWo2fM9w7GtA+L2925PYu7V3DhpXW1JnFoqqYk78lPVPa36iStgxfR3T3EaxtZZ8fh9bZ1ZUVDnTPafEFxOx9yr2xai8clrRs4WXhvHNVT4fPlryT3n1mPtH/wAYHh6w25YhpQG3iJ0FXcJzVmB3R0TS0BoI7jsNyPNdcX4AB2L9VylYpWKx6PWaLSV0mCmCnasbCIi2WhERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERB//Z"}/*E*/;</script>
-<script>
-(function(){
-var C=window.CFG,r=document.documentElement.style,th=C.th||{};
-['a1','a2','a3','bg'].forEach(function(k){if(th[k])r.setProperty('--'+k,th[k])});
-if(C.px&&!window.__PV){
-!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
-fbq('init',C.px);fbq('track','PageView');
-}
-})();
-</script>
-<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1211701097862195&ev=PageView&noscript=1"/></noscript>
-<style>
-:root{--a1:#a7f3d0;--a2:#34d399;--a3:#059669;--bg:#022c22}
-*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',system-ui,sans-serif}
-body{min-height:100vh;display:flex;justify-content:center;align-items:center;padding:20px;color:#fff;overflow-x:hidden;
-background:radial-gradient(circle at top,var(--a3) 0%,color-mix(in srgb,var(--a3) 45%,var(--bg)) 25%,var(--bg) 60%,color-mix(in srgb,var(--bg) 40%,#000) 100%)}
-.wrapper{width:100%;max-width:450px;text-align:center}
-.card{position:relative;overflow:hidden;padding:40px 28px;border-radius:30px;
-background:color-mix(in srgb,var(--bg) 88%,#000);
-border:1px solid color-mix(in srgb,var(--a2) 25%,transparent);
-box-shadow:0 20px 60px rgba(0,0,0,.6),0 0 40px color-mix(in srgb,var(--a2) 10%,transparent);
-animation:float 4s ease-in-out infinite}
-.card::before,.card::after{content:"";position:absolute;width:240px;height:240px;border-radius:50%;filter:blur(120px);opacity:.15}
-.card::before{background:var(--a2);top:-120px;right:-120px}
-.card::after{background:var(--a3);bottom:-120px;left:-120px}
-@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
-@media(prefers-reduced-motion:reduce){.card{animation:none}}
-.profile{width:125px;height:125px;border-radius:50%;object-fit:cover;border:4px solid var(--a2);position:relative;z-index:2;
-box-shadow:0 0 30px color-mix(in srgb,var(--a2) 40%,transparent),0 0 60px color-mix(in srgb,var(--a3) 20%,transparent)}
-.verify{margin-top:10px;color:var(--a2);font-size:14px;font-weight:700}
-.ck{color:var(--a1)}
-h2{margin-top:15px;font-size:28px;position:relative;z-index:2}
-.stats{margin-top:15px;color:var(--a2);font-size:14px;line-height:1.8;font-weight:700}
-.btn{margin-top:25px;display:flex;align-items:center;justify-content:center;gap:12px;width:100%;padding:18px;border-radius:60px;
-text-decoration:none;color:var(--bg);font-size:17px;font-weight:800;position:relative;overflow:hidden;transition:.4s;
-background:linear-gradient(135deg,var(--a1),var(--a2),var(--a3));box-shadow:0 10px 40px color-mix(in srgb,var(--a2) 35%,transparent)}
-.btn:hover{transform:translateY(-3px) scale(1.03)}
-.btn::before{content:"";position:absolute;top:0;left:-100%;width:100%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.5),transparent);transition:.8s}
-.btn:hover::before{left:100%}
-.btn svg{width:24px;height:24px;flex:none;fill:currentColor}
-.timer{margin-top:18px;color:#cbd5e1;font-size:14px}
-.text{margin-top:20px;line-height:1.9;font-size:15px;color:#e2e8f0}
-.benefits{margin-top:22px;background:rgba(255,255,255,.04);border:1px solid color-mix(in srgb,var(--a2) 15%,transparent);border-radius:18px;padding:18px;text-align:start}
-.benefits .ln{padding:8px 0;color:#f8fafc;font-size:14px}
-.adv{margin-top:20px;padding-top:12px;border-top:1px solid rgba(255,255,255,.08)}
-.adv p{font-weight:bold;margin-bottom:6px;font-size:11px;color:#94a3b8}
-.adv a{display:inline-block;background:#229ED9;color:#fff;padding:6px 14px;border-radius:6px;text-decoration:none;font-weight:600;font-size:12px}
-.disclaimer{margin-top:22px;font-size:11px;line-height:1.8;color:#cbd5e1;opacity:.8;padding:0 10px}
-@media(max-width:480px){.card{padding:35px 22px}h2{font-size:24px}.profile{width:110px;height:110px}.btn{font-size:15px}}
-</style>
-</head><body>
-<div class="wrapper"><div class="card">
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Precious Skill Learning Academy | Advanced Trading Skills</title>
+  <meta name="description" content="Precious Skill Learning Academy - Learn Advanced Trading Skills in Hindi & English. Educational Telegram Channel." />
 
-<img id="pic" class="profile" alt="Profile" src="">
+  <!-- Meta Pixel Code (Pixel ID: 1946699086490135) -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
 
-<div class="verify ln"><span class="ck">✔</span> <span data-k="verify">VERIFIED LEARNING COMMUNITY</span></div>
+    fbq('init', '1946699086490135');
+    fbq('track', 'PageView');
+  </script>
+  <noscript>
+    <img height="1" width="1" style="display:none"
+      src="https://www.facebook.com/tr?id=1946699086490135&ev=PageView&noscript=1" />
+  </noscript>
+  <!-- End Meta Pixel Code -->
 
-<h2 class="ln" data-k="title">Educlay Skill Learning Hub</h2>
+  <style>
+    :root {
+      --brand-green: #0f9d58;
+      --brand-dark: #111827;
+      --bg-light: #f8fafc;
+      --white: #ffffff;
+    }
 
-<div class="stats">
-<div class="ln">⭐ <span data-k="s1">15,000+ Learners</span></div>
-<div class="ln">🌍 <span data-k="s2">Global Learning Community</span></div>
-<div class="ln">🔥 <span data-k="s3">Daily Live Educational Updates</span></div>
-</div>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Roboto, 'Noto Sans Devanagari', sans-serif;
+    }
 
-<a class="btn" id="telegramBtn" href="#" rel="noopener noreferrer">
-<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.8 15.6l-.4 4.2c.6 0 .9-.3 1.2-.6l2.9-2.7 6 4.4c1.1.6 1.9.3 2.2-1L23.9 4c.4-1.6-.6-2.2-1.6-1.8L1.3 10.4c-1.5.6-1.5 1.5-.3 1.9l5.4 1.7L19 6.1c.6-.4 1.1-.2.7.2L9.8 15.6z"/></svg>
-<span data-k="btn">JOIN FREE TELEGRAM CHANNEL</span>
-<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.8 15.6l-.4 4.2c.6 0 .9-.3 1.2-.6l2.9-2.7 6 4.4c1.1.6 1.9.3 2.2-1L23.9 4c.4-1.6-.6-2.2-1.6-1.8L1.3 10.4c-1.5.6-1.5 1.5-.3 1.9l5.4 1.7L19 6.1c.6-.4 1.1-.2.7.2L9.8 15.6z"/></svg>
-</a>
+    body {
+      background: var(--bg-light);
+      color: var(--brand-dark);
+      line-height: 1.6;
+    }
 
-<div class="timer ln" id="timer" data-k="timer" style="display:none">Redirecting to Telegram in {n} seconds…</div>
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 20px 16px 40px;
+    }
 
-<div class="text">
-<div class="ln">📚 <span data-k="intro">A dedicated community for Stock Market Education and Financial Knowledge.</span></div><br>
-<div class="ln" data-k="desc">Learn market concepts, trading basics, technical analysis, and financial awareness through educational content designed for learners of all levels.</div>
-</div>
+    /* Header & Logo */
+    .header {
+      text-align: center;
+      background: var(--white);
+      padding: 20px;
+      border-radius: 16px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+      margin-bottom: 20px;
+    }
 
-<div class="benefits">
-<div class="ln">📈 <span data-k="b1">Daily Market Updates</span></div>
-<div class="ln">📚 <span data-k="b2">Educational Learning Content</span></div>
-<div class="ln">🎯 <span data-k="b3">Beginner-Friendly Explanations</span></div>
-<div class="ln">🔥 <span data-k="b4">24 x 7 Dedicated Community Support</span></div>
-<div class="ln">💡 <span data-k="b5">Financial Awareness &amp; Knowledge</span></div>
-</div>
+    .logo-img {
+      max-width: 210px;
+      width: 100%;
+      height: auto;
+      margin-bottom: 10px;
+      border-radius: 8px;
+    }
 
-<div class="adv">
-<p class="ln" data-k="advBy">Advertised by : SRS Marketing Agency</p>
-<a id="adv" class="ln" href="#" target="_blank" rel="noopener" data-k="advBtn">📩 Visit @ SRS Marketing Agency.</a>
-</div>
+    .academy-name {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--brand-dark);
+      letter-spacing: 0.3px;
+    }
 
-<div class="disclaimer ln" data-k="disc">Disclaimer: This platform is intended solely for educational and informational purposes. It does not provide investment, trading, financial, or advisory services. Please conduct your own research and consult qualified professionals before making any financial decisions.</div>
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(135deg, #064e3b 0%, #0f9d58 100%);
+      color: var(--white);
+      padding: 28px 20px;
+      border-radius: 16px;
+      text-align: center;
+      margin-bottom: 20px;
+      box-shadow: 0 8px 20px rgba(15, 157, 88, 0.25);
+    }
 
-</div></div>
+    .badge {
+      display: inline-block;
+      background: rgba(255,255,255,0.18);
+      padding: 6px 14px;
+      border-radius: 50px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
 
-<script>
-(function(){
-var C=window.CFG,pv=window.__PV,$=function(s){return document.querySelector(s)};
-document.querySelectorAll('[data-k]').forEach(function(el){
- var k=el.dataset.k;
- if(C.t&&C.t[k]!=null)el.textContent=C.t[k];
- if(C.l&&/^(ur|ar)$/.test(C.l[k]||''))(el.closest('.ln')||el).dir='rtl';
-});
-$('#pic').src=C.img;
-var b=$('#telegramBtn');b.href=C.tg;$('#adv').href=C.adv||C.tg;
-if(pv)document.addEventListener('click',function(e){if(e.target.closest('a'))e.preventDefault()});
-b.addEventListener('click',function(e){
- e.preventDefault();if(pv)return;
- try{fbq('track','Subscribe',{content_name:'Telegram Community',button_click:true},{eventID:'telegram_subscribe_'+Date.now()})}catch(x){}
- setTimeout(function(){location.href=C.tg},700);
-});
-if(C.auto){
- var tm=$('#timer'),tt=tm.textContent,n=C.secs||30;
- tm.style.display='block';
- var up=function(){tm.textContent=tt.replace('{n}',n)};up();
- if(!pv)var iv=setInterval(function(){n--;if(n<=0){clearInterval(iv);location.href=C.tg}else up()},1000);
-}
-})();
-</script>
-</body></html>
+    .hero h1 {
+      font-size: 1.55rem;
+      line-height: 1.35;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 1rem;
+      opacity: 0.95;
+      margin-bottom: 20px;
+    }
+
+    /* CTA Button */
+    .cta-btn {
+      display: inline-block;
+      width: 100%;
+      background: #ffffff;
+      color: #064e3b;
+      font-size: 1.1rem;
+      font-weight: 800;
+      text-decoration: none;
+      padding: 16px 20px;
+      border-radius: 12px;
+      box-shadow: 0 6px 16px rgba(0,0,0,0.2);
+      transition: transform 0.15s ease, background 0.2s;
+      cursor: pointer;
+      border: none;
+    }
+
+    .cta-btn:hover {
+      background: #f0fdf4;
+      transform: translateY(-2px);
+    }
+
+    .cta-btn.disabled {
+      pointer-events: none;
+      opacity: 0.75;
+    }
+
+    .cta-subtext {
+      font-size: 0.8rem;
+      margin-top: 10px;
+      opacity: 0.9;
+    }
+
+    /* Content Cards */
+    .card {
+      background: var(--white);
+      padding: 22px 18px;
+      border-radius: 16px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+      margin-bottom: 20px;
+    }
+
+    .card h2 {
+      font-size: 1.2rem;
+      color: var(--brand-green);
+      margin-bottom: 14px;
+      text-align: center;
+    }
+
+    .feature-list {
+      list-style: none;
+      display: grid;
+      gap: 12px;
+    }
+
+    .feature-list li {
+      background: #f0fdf4;
+      border-left: 4px solid var(--brand-green);
+      padding: 12px 14px;
+      border-radius: 8px;
+      font-size: 0.95rem;
+    }
+
+    .feature-list strong {
+      display: block;
+      color: #111827;
+      font-size: 1rem;
+    }
+
+    .feature-list span {
+      color: #4b5563;
+      font-size: 0.9rem;
+    }
+
+    /* Advertised By */
+    .advertised {
+      text-align: center;
+      font-size: 0.95rem;
+      padding: 14px;
+      background: #e2e8f0;
+      border-radius: 12px;
+      margin-bottom: 14px;
+      font-weight: 600;
+    }
+
+    .advertised a {
+      color: #0f766e;
+      text-decoration: underline;
+    }
+
+    /* Footer Disclaimer */
+    .footer {
+      text-align: center;
+      font-size: 0.82rem;
+      color: #6b7280;
+      padding: 16px;
+      background: var(--white);
+      border-radius: 12px;
+      border: 1px solid #e5e7eb;
+    }
+
+    .footer p + p {
+      margin-top: 6px;
+    }
+
+    @media (max-width: 480px) {
+      .hero h1 {
+        font-size: 1.3rem;
+      }
+      .cta-btn {
+        font-size: 1rem;
+        padding: 15px 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+
+    <!-- Header with Logo -->
+    <header class="header">
+      <img src="logo.jpeg" alt="Precious Skill Learning Academy Logo" class="logo-img" />
+      <div class="academy-name">Precious Skill Learning Academy</div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="badge">📚 Free Educational Channel / फ्री एजुकेशनल चैनल</div>
+      <h1>Master Advanced Trading Skills<br>एडवांस्ड ट्रेडिंग स्किल्स सीखें</h1>
+      <p>
+        Learn Stock Market, Price Action & Risk Management in simple Hindi & English.<br>
+        स्टॉक मार्केट, प्राइस एक्शन और रिस्क मैनेजमेंट आसान हिंदी और इंग्लिश में सीखें।
+      </p>
+
+      <!-- Telegram Join Button (Triggers Meta Lead Event) -->
+      <a 
+        id="telegramBtn"
+        href="https://t.me/+0n71bVhK84o0NjE1"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="cta-btn"
+      >
+        👉 Join Telegram Channel Now<br>
+        <span style="font-size:0.92rem;">अभी टेलीग्राम चैनल जॉइन करें</span>
+      </a>
+      <div class="cta-subtext">
+        100% Educational Content • No Fake Promises
+      </div>
+    </section>
+
+    <!-- What You Will Learn -->
+    <section class="card">
+      <h2>What You Will Learn / आप क्या सीखेंगे?</h2>
+      <ul class="feature-list">
+        <li>
+          <strong>📈 Advanced Trading & Price Action</strong>
+          <span>एडवांस्ड ट्रेडिंग और प्राइस एक्शन की पूरी जानकारी</span>
+        </li>
+        <li>
+          <strong>🛡️ Risk & Capital Management</strong>
+          <span>अपने कैपिटल को सुरक्षित रखने के तरीके और रिस्क मैनेजमेंट</span>
+        </li>
+        <li>
+          <strong>📊 Technical & Chart Analysis</strong>
+          <span>चार्ट पढ़ना और टेक्निकल एनालिसिस सीखें</span>
+        </li>
+        <li>
+          <strong>🎓 Beginner to Advanced Skills</strong>
+          <span>बेसिक से लेकर एडवांस लेवल तक स्टेप-बाय-स्टेप लर्निंग</span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Second CTA -->
+    <section class="card" style="text-align:center;">
+      <h2>Ready to Start Learning? / क्या आप सीखने के लिए तैयार हैं?</h2>
+      <a 
+        id="telegramBtnBottom"
+        href="https://t.me/+0n71bVhK84o0NjE1"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="cta-btn"
+        style="background:#0f9d58; color:#ffffff;"
+      >
+        🚀 Join Telegram Channel / चैनल जॉइन करें
+      </a>
+    </section>
+
+    <!-- Advertised By (Just above Footer) -->
+    <div class="advertised">
+      Advertises by : SRS Marketing Agency — 
+      <a href="https://t.me/srsagency" target="_blank" rel="noopener noreferrer">t.me/srsagency</a>
+    </div>
+
+    <!-- Footer Disclaimer -->
+    <footer class="footer">
+      <p><strong>Disclaimer:</strong> This channel is only for educational purposes we not recommend any investment.</p>
+      <p>यह चैनल केवल शैक्षिक उद्देश्यों के लिए है, हम किसी भी निवेश की सलाह नहीं देते हैं।</p>
+    </footer>
+
+  </div>
+
+  <!-- Meta Pixel Lead Event + Anti-Fake / Duplicate Click Script -->
+  <script>
+    (function () {
+      const TELEGRAM_URL = "https://t.me/+0n71bVhK84o0NjE1";
+      let isRedirected = false;
+
+      // Meta Pixel Standard Lead Event Function
+      function fireLeadEvent() {
+        const eventId = "lead_" + Date.now() + "_" + Math.random().toString(36).substring(2, 10);
+
+        if (typeof fbq === "function") {
+          fbq(
+            "track",
+            "Lead",
+            {
+              content_name: "Precious Skill Learning Academy Telegram Join",
+              content_category: "Advanced Trading Skill Learning",
+              status: "telegram_click"
+            },
+            { eventID: eventId }
+          );
+        }
+      }
+
+      function handleTelegramClick(e) {
+        // 1. बॉट/स्क्रिप्ट क्लिक ब्लॉक करें (सिर्फ असली यूजर क्लिक ही मान्य)
+        if (!e.isTrusted) {
+          e.preventDefault();
+          return;
+        }
+
+        // 2. डबल-क्लिक / बार-बार क्लिक से फेक रिक्वेस्ट रोकें
+        if (isRedirected) {
+          e.preventDefault();
+          return;
+        }
+
+        e.preventDefault();
+        isRedirected = true;
+
+        const btn1 = document.getElementById("telegramBtn");
+        const btn2 = document.getElementById("telegramBtnBottom");
+        [btn1, btn2].forEach(btn => {
+          if (btn) btn.classList.add("disabled");
+        });
+
+        // 3. Meta Pixel Lead Event फायर करें (1 Click = 1 Lead)
+        fireLeadEvent();
+
+        // 4. Telegram लिंक केवल एक बार खोलें
+        window.open(TELEGRAM_URL, "_blank", "noopener,noreferrer");
+
+        // 5. 4 सेकंड बाद बटन दोबारा एक्टिव करें (अगर यूजर वापस पेज पर आए)
+        setTimeout(() => {
+          isRedirected = false;
+          [btn1, btn2].forEach(btn => {
+            if (btn) btn.classList.remove("disabled");
+          });
+        }, 4000);
+      }
+
+      const btn1 = document.getElementById("telegramBtn");
+      const btn2 = document.getElementById("telegramBtnBottom");
+
+      if (btn1) btn1.addEventListener("click", handleTelegramClick);
+      if (btn2) btn2.addEventListener("click", handleTelegramClick);
+    })();
+  </script>
+</body>
+</html>
