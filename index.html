@@ -19,7 +19,7 @@ t.src=v;s=b.getElementsByTagName(e)[0];
 s.parentNode.insertBefore(t,s)}(window, document,'script',
 'https://connect.facebook.net/en_US/fbevents.js');
 fbq('init', '1464085142135312');
-fbq('track', 'PageView');
+if (location.hash !== '#notg') fbq('track', 'PageView');
 </script>
 <noscript><img height="1" width="1" style="display:none"
 src="https://www.facebook.com/tr?id=1464085142135312&ev=PageView&noscript=1"
@@ -147,11 +147,42 @@ src="https://www.facebook.com/tr?id=1464085142135312&ev=PageView&noscript=1"
   @keyframes btnArrow{0%,100%{transform:translateX(0);}50%{transform:translateX(7px);}}
   @media (prefers-reduced-motion:reduce){.cta-btn,.cta-btn::before,.cta-arrow{animation:none;}}
 
-  .inapp-notice{
-    background:rgba(255,193,7,.12);border:1px solid rgba(255,193,7,.4);
-    color:#ffe9a8;font-size:12px;line-height:1.5;border-radius:12px;
-    padding:10px 12px;margin:14px 0;text-align:center;
+  button.cta-btn{font-family:inherit;}
+  .cta-btn.is-locked{
+    background:#2a2f3a;color:#aeb4c0;box-shadow:none;animation:none;cursor:not-allowed;text-shadow:none;
   }
+  .cta-btn.is-locked::before,.cta-btn.is-locked .cta-free,.cta-btn.is-locked .cta-arrow{display:none;}
+
+  .notg{
+    background:var(--card);border:1px solid rgba(212,175,55,.45);border-radius:16px;
+    padding:18px 16px;margin:18px 0 0;text-align:center;
+  }
+  .notg[hidden],.notg [hidden],.sheet[hidden]{display:none;}
+  .notg>b{font-size:16px;color:#fff;}
+  .notg p{font-size:13px;line-height:1.5;color:#c9cdd6;margin:6px 0 14px;}
+  .notg .notg-hint{margin:14px 0 0;color:var(--gold-light);}
+  .notg-install,.notg-retry{
+    display:block;width:100%;min-height:48px;padding:13px;border-radius:12px;font:inherit;
+    font-size:15px;font-weight:700;text-decoration:none;cursor:pointer;
+  }
+  .notg-install{background:var(--gold);color:#14110a;}
+  .notg-retry{background:none;border:1px solid rgba(255,255,255,.22);color:#fff;margin-top:10px;}
+
+  .sheet{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.66);display:flex;align-items:flex-end;justify-content:center;}
+  .sheet-card{
+    width:100%;max-width:520px;background:var(--card);border-radius:22px 22px 0 0;text-align:center;
+    padding:24px 18px calc(22px + env(safe-area-inset-bottom));animation:fadeUp .22s ease both;
+  }
+  .sheet-card h2{font-size:19px;line-height:1.35;color:#fff;margin-bottom:6px;}
+  .sheet-card p{font-size:13px;line-height:1.5;color:#c9cdd6;min-height:20px;}
+  .tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0 14px;}
+  .tile{
+    height:92px;border-radius:16px;border:1px solid rgba(255,255,255,.14);background:var(--dark2);
+    color:var(--gold-light);display:flex;align-items:center;justify-content:center;cursor:pointer;
+  }
+  .tile svg{width:38px;height:38px;}
+  .tile:active{border-color:var(--gold);}
+  .sheet-link{background:none;border:0;color:#c9cdd6;font:inherit;font-size:14px;text-decoration:underline;min-height:44px;padding:0 12px;cursor:pointer;}
   .cta-sub{text-align:center;font-size:11.5px;color:var(--muted);margin-top:12px;}
   .cta-sub b{color:var(--gold-light);}
 
@@ -206,18 +237,23 @@ src="https://www.facebook.com/tr?id=1464085142135312&ev=PageView&noscript=1"
   </div>
 
   <!-- Button upar rakha gaya hai taaki bina scroll kiye dikhe -->
-  <div id="inAppNotice" class="inapp-notice" style="display:none;">
-    ⚠️ You're inside an app browser. For Telegram to open properly, tap <b><span id="inAppMenuHint">⋮</span></b> above and choose <b>"Open in Browser"</b>, then tap Join again.
+  <!-- Telegram na mile to yahi dikhega; Join button band rahega -->
+  <div id="noTg" class="notg" role="status" hidden>
+    <b id="noTgTitle">Telegram is not on this phone</b>
+    <p id="noTgText">Install the free Telegram app and sign in, then come back here to join.</p>
+    <a class="notg-install" id="installBtn" href="https://play.google.com/store/apps/details?id=org.telegram.messenger" target="_blank" rel="noopener">Install Telegram</a>
+    <button type="button" class="notg-retry" id="retryBtn">I have Telegram, try again</button>
+    <p id="inAppHint" class="notg-hint" hidden>Already have it? Tap <b id="inAppMenuHint">⋮</b> above, choose <b>Open in Browser</b>, and join from there.</p>
   </div>
 
   <div class="cta-block">
-    <a class="cta-btn" id="joinBtn" href="https://t.me/+0n71bVhK84o0NjE1" rel="noopener">
+    <button type="button" class="cta-btn is-locked" id="joinBtn" aria-disabled="true">
       <span class="cta-free">FREE</span>
       <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9.99 15.5l-.35 4.93c.5 0 .72-.22.98-.47l2.35-2.24 4.87 3.57c.9.5 1.53.24 1.77-.83L23 4.2c.32-1.28-.46-1.79-1.33-1.47L1.1 10.42c-1.25.5-1.23 1.2-.22 1.5l5.63 1.76L19.9 6.5c.6-.4 1.15-.18.7.24z"/></svg>
       <span class="cta-txt">Join Free on Telegram</span>
       <span class="cta-arrow">➜</span>
-    </a>
-    <p class="cta-sub">👆 Tap to join <b>instantly</b> — no signup, no cost</p>
+    </button>
+    <p class="cta-sub">👆 Telegram app required on this phone — <b>free to join</b></p>
   </div>
 
   <div class="stats-row fadein">
@@ -241,12 +277,12 @@ src="https://www.facebook.com/tr?id=1464085142135312&ev=PageView&noscript=1"
   <div class="testi fadein"><div class="stars">★★★★★</div><p>Consistent, clear and honest updates every single day. Highly recommend joining.</p><div class="name">— Priya K., Member</div></div>
 
   <div class="cta-block" style="position:static;">
-    <a class="cta-btn" id="joinBtn2" href="https://t.me/+0n71bVhK84o0NjE1" rel="noopener">
+    <button type="button" class="cta-btn is-locked" id="joinBtn2" aria-disabled="true">
       <span class="cta-free">FREE</span>
       <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9.99 15.5l-.35 4.93c.5 0 .72-.22.98-.47l2.35-2.24 4.87 3.57c.9.5 1.53.24 1.77-.83L23 4.2c.32-1.28-.46-1.79-1.33-1.47L1.1 10.42c-1.25.5-1.23 1.2-.22 1.5l5.63 1.76L19.9 6.5c.6-.4 1.15-.18.7.24z"/></svg>
       <span class="cta-txt">Join Trader Gautam Jha Now</span>
       <span class="cta-arrow">➜</span>
-    </a>
+    </button>
     <p class="cta-sub">🔥 Join <b>15,000+</b> traders learning for free</p>
   </div>
 
@@ -256,104 +292,215 @@ src="https://www.facebook.com/tr?id=1464085142135312&ev=PageView&noscript=1"
   </footer>
 </div>
 
+<!-- Tap ke baad ka human check -->
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle" hidden>
+  <div class="sheet-card">
+    <h2 id="sheetTitle">Tap the paper plane to open Telegram</h2>
+    <p id="sheetMsg" aria-live="polite">This keeps bots out of the channel.</p>
+    <div class="tiles" id="tiles"></div>
+    <button type="button" class="sheet-link" id="noAppBtn">I don't have Telegram</button>
+    <button type="button" class="sheet-link" id="closeBtn">Close</button>
+  </div>
+</div>
+
 <script>
 (function(){
-  var INVITE = "0n71bVhK84o0NjE1";                  // sirf yahin invite code badalna hai
-  var TELEGRAM_LINK = "https://t.me/+" + INVITE;
-  var MIN_DWELL_MS = 1500;                           // kam se kam itna visible time (2 sec)
-  var DEDUP_KEY = "gautamjha_lead_sent";
-  var DEVICE_KEY = "gautamjha_lead_device";
-  var DEVICE_COOLDOWN_MS = 12 * 60 * 60 * 1000;
+  /* ================= SETTINGS ================= */
+  // Invite code (t.me/+ ke baad wala hissa) 3 tukdon me likhein, taaki link-scraper bots ko poora link na mile
+  var INVITE_PARTS = ["0n71b", "VhK84", "o0NjE1"];
+  var LEAD_EVENT = "Lead";
+  var MIN_VISIBLE_MS = 1500;                      // itni der page dekhne ke baad hi button active hoga
+  var MAX_OPENS = 3;                              // ek phone se 12 ghante me max itni baar Telegram khulega
+  var WINDOW_MS = 12 * 60 * 60 * 1000;
+  // Sirf India allow karna ho to: ["Asia/Kolkata", "Asia/Calcutta"].  Khali = sab allow
+  var ALLOWED_TIMEZONES = [];
+  /* ============================================ */
 
-  // ---- Dwell time: sirf tab count hota hai jab page screen par visible ho ----
-  var visibleMs = 0, lastTick = Date.now();
-  setInterval(function(){
-    var n = Date.now();
-    if (document.visibilityState === "visible") visibleMs += Math.min(n - lastTick, 500);
-    lastTick = n;
-  }, 250);
+  var K_LEAD = "gautamjha_lead_device", K_OPENS = "gautamjha_opens", K_NOTG = "gautamjha_notg";
+  var APP_WAIT_MS = 2500;                         // itne me Telegram na khule to "not found"
+  var LATE_OPEN_MS = 12000;                       // "Open in Telegram?" popup par sochne ka time
 
-  // ---- Asli press detect (script se bheje gaye synthetic events trusted nahi hote) ----
-  var pressedAt = 0, lastClickAt = 0;
-  function markPress(e){ if (e.isTrusted) pressedAt = Date.now(); }
+  function $(id){ return document.getElementById(id); }
+  function get(k){ try { return localStorage.getItem(k); } catch(e){ return null; } }
+  function set(k, v){ try { v === null ? localStorage.removeItem(k) : localStorage.setItem(k, v); } catch(e){} }
 
-  function looksAutomated(){
-    try {
-      if (navigator.webdriver) return true;
-      var ua = navigator.userAgent || "";
-      if (/HeadlessChrome|PhantomJS|SlimerJS|Selenium|puppeteer|playwright|bot|crawler|spider/i.test(ua)) return true;
-      if (window.callPhantom || window._phantom || window.__nightmare) return true;
-      if (navigator.languages && navigator.languages.length === 0) return true;
-    } catch(e){}
-    return false;
+  var ua = navigator.userAgent || "", plat = navigator.platform || "", touch = navigator.maxTouchPoints || 0;
+  var isAndroid = /Android/i.test(ua);
+  var isIOS = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && touch > 1);
+  var isInApp = /FBAN|FBAV|FB_IAB|Instagram|Line\//i.test(ua);
+  var btns = [$("joinBtn"), $("joinBtn2")];
+  var labels = btns.map(function(b){ return b.querySelector(".cta-txt").textContent; });
+
+  function filtered(reason){
+    // Events Manager > FilteredClick: kaun sa click kyun roka gaya
+    if (typeof fbq === "function") fbq("trackCustom", "FilteredClick", { reason: reason });
   }
 
-  function sentThisSession(){ try { return sessionStorage.getItem(DEDUP_KEY) === "1"; } catch(e){ return false; } }
-  function sentFromDevice(){
+  /* ---- 1. Bot / emulator / desktop check ---- */
+  function softwareGPU(){
     try {
-      var last = parseInt(localStorage.getItem(DEVICE_KEY) || "0", 10);
-      return last && (Date.now() - last) < DEVICE_COOLDOWN_MS;
+      var gl = document.createElement("canvas").getContext("webgl");
+      var x = gl && gl.getExtension("WEBGL_debug_renderer_info");
+      return !!x && /swiftshader|llvmpipe|virtualbox|vmware/i.test(gl.getParameter(x.UNMASKED_RENDERER_WEBGL));
     } catch(e){ return false; }
   }
-  function markSent(){
-    try { sessionStorage.setItem(DEDUP_KEY, "1"); } catch(e){}
-    try { localStorage.setItem(DEVICE_KEY, String(Date.now())); } catch(e){}
-  }
-
-  function trackLead(){
-    if (typeof fbq === "function") {
-      fbq('track', 'Lead', { content_name: 'Learn with Trader Gautam Jha', content_category: 'Telegram Join' });
+  function blockReason(){
+    if (navigator.webdriver || window.callPhantom || window._phantom || window.__nightmare) return "automated";
+    // "\bbot" isliye: CUBOT naam ke asli phone block na hon
+    if (/Headless|PhantomJS|Selenium|puppeteer|playwright|\bbot\b|[a-z]+bot\/|crawler|spider|facebookexternalhit/i.test(ua)) return "automated";
+    if (navigator.languages && navigator.languages.length === 0) return "automated";
+    if (!isAndroid && !isIOS) return "desktop";
+    if (touch === 0) return "fake_mobile";
+    if (isAndroid && /Win|Mac|x86|i686/i.test(plat)) return "emulator";
+    if (/iPhone|iPod/.test(ua) && /Win|Linux/i.test(plat)) return "fake_mobile";
+    if (softwareGPU()) return "emulator";
+    if (ALLOWED_TIMEZONES.length) {
+      var tz = ""; try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone; } catch(e){}
+      if (tz && ALLOWED_TIMEZONES.indexOf(tz) < 0) return "outside_region";
     }
+    return "";
   }
-  function trackFiltered(reason){
-    // Sirf diagnostics ke liye: Events Manager me dikhega kitne clicks kyun filter hue
-    if (typeof fbq === "function") fbq('trackCustom', 'FilteredClick', { reason: reason });
+  var blocked = blockReason();
+
+  /* ---- 2. Button lock / unlock ---- */
+  var ready = false;
+  function lock(text){
+    ready = false;
+    btns.forEach(function(b){ b.classList.add("is-locked"); b.setAttribute("aria-disabled", "true"); b.querySelector(".cta-txt").textContent = text; });
+  }
+  function unlock(){
+    ready = true;
+    btns.forEach(function(b, i){ b.classList.remove("is-locked"); b.setAttribute("aria-disabled", "false"); b.querySelector(".cta-txt").textContent = labels[i]; });
+  }
+  function opens(){
+    var a = []; try { a = JSON.parse(get(K_OPENS)) || []; } catch(e){}
+    return a.filter(function(t){ return Date.now() - t < WINDOW_MS; });
+  }
+  function refresh(){
+    if (blocked) lock(blocked === "desktop" ? "Open this page on your phone" : "Not available on this device");
+    else if (get(K_NOTG)) showNoTelegram(true);
+    else if (opens().length >= MAX_OPENS) lock("Already opened in Telegram");
+    else unlock();
   }
 
-  // Redirect KABHI block ya delay nahi hota. Sirf Lead pixel filter hota hai.
-  function handleJoin(e){
-    if (e.isTrusted === false) { e.preventDefault(); return; }
-    var now = Date.now(), reason = "";
-    if (looksAutomated()) reason = "automated";
-    else if (sentThisSession() || sentFromDevice()) reason = "duplicate";
-    else if (lastClickAt && (now - lastClickAt) < 400) reason = "rapid_click";
-    else if (!pressedAt || (now - pressedAt) > 5000) reason = "no_real_press";
-    else if (visibleMs < MIN_DWELL_MS) reason = "low_dwell";
-    lastClickAt = now;
-
-    if (reason) { trackFiltered(reason); return; }
-    markSent();
-    trackLead();
-    // no preventDefault, no setTimeout: native href navigation chalta rahe
+  /* ---- 3. Telegram nahi hai ---- */
+  function showNoTelegram(sure){
+    $("noTgTitle").textContent = sure ? "Telegram is not on this phone" : "Telegram did not open";
+    $("noTg").hidden = false;
+    lock("Telegram app needed");
   }
-
-  var btns = [document.getElementById("joinBtn"), document.getElementById("joinBtn2")];
-  btns.forEach(function(b){
-    if (!b) return;
-    ["pointerdown","touchstart","mousedown"].forEach(function(t){ b.addEventListener(t, markPress, {passive:true}); });
-    b.addEventListener("keydown", function(e){ if (e.key === "Enter" || e.key === " ") markPress(e); });
-    b.addEventListener("click", handleJoin);
+  $("installBtn").href = isIOS ? "https://apps.apple.com/app/telegram-messenger/id686449807"
+                               : "https://play.google.com/store/apps/details?id=org.telegram.messenger";
+  if (isInApp) { $("inAppHint").hidden = false; if (isIOS) $("inAppMenuHint").textContent = "•••"; }
+  $("installBtn").addEventListener("click", function(){ attempt = null; });
+  $("retryBtn").addEventListener("click", function(e){
+    if (!e.isTrusted) return;
+    attempt = null; set(K_NOTG, null); $("noTg").hidden = true; refresh();
   });
 
-  // ---- In-app browser (Facebook/Instagram) ----
-  var ua = navigator.userAgent || "";
-  var isAndroid = /Android/i.test(ua);
-  var isIOS = /iPhone|iPad|iPod/i.test(ua);
-  var isInApp = /FBAN|FBAV|FB_IAB|Instagram|Line\//i.test(ua);
+  /* ---- 4. Human check: sahi icon par tap ---- */
+  var ICONS = [
+    { ok:true, name:"Paper plane", d:"M2 11.5 22 3l-4 18-6-5-3 4-1-6 9-7-11 6z" },
+    { name:"Star",  d:"m12 2 3 6.6 7 .8-5.200 4.800 1.400 7L12 17.700 5.800 21.200l1.400-7L2 9.400l7-.8z" },
+    { name:"Heart", d:"M12 21S3 15 3 8.500A4.800 4.800 0 0 1 12 6a4.800 4.800 0 0 1 9 2.500C21 15 12 21 12 21z" }
+  ];
+  var wrong = 0, sheetAt = 0, coolUntil = 0;
+  function drawTiles(){
+    var list = ICONS.slice();
+    for (var i = list.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = list[i]; list[i] = list[j]; list[j] = t; }
+    var box = $("tiles"); box.textContent = "";
+    list.forEach(function(ic){
+      var b = document.createElement("button");
+      b.type = "button"; b.className = "tile"; b.setAttribute("aria-label", ic.name);
+      b.innerHTML = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="' + ic.d + '"/></svg>';
+      b.addEventListener("click", function(e){ pick(e, !!ic.ok); });
+      box.appendChild(b);
+    });
+    sheetAt = Date.now();
+  }
+  function closeSheet(){ $("sheet").hidden = true; }
+  function pick(e, ok){
+    if (!e.isTrusted) { filtered("synthetic"); return; }
+    if (Date.now() - sheetAt < 350) return;       // double-tap se galti se tile na dabe
+    if (ok) { closeSheet(); openTelegram(); return; }
+    wrong++; filtered("wrong_icon");
+    if (wrong >= 3) { wrong = 0; coolUntil = Date.now() + 30000; closeSheet(); lock("Try again in 30 seconds"); setTimeout(refresh, 30000); return; }
+    $("sheetMsg").textContent = "Not that one. Tap the paper plane.";
+    drawTiles();
+  }
+  function onJoin(e){
+    if (!e.isTrusted) { filtered("synthetic"); return; }
+    if (!ready) { if (blocked) filtered(blocked); return; }
+    if (Date.now() < coolUntil) return;
+    $("sheetMsg").textContent = "This keeps bots out of the channel.";
+    $("sheet").hidden = false; drawTiles();
+  }
+  btns.forEach(function(b){ b.addEventListener("click", onJoin); });
+  $("closeBtn").addEventListener("click", closeSheet);
+  $("sheet").addEventListener("click", function(e){ if (e.target === this && Date.now() - sheetAt > 350) closeSheet(); });
+  document.addEventListener("keydown", function(e){ if (e.key === "Escape") closeSheet(); });
+  $("noAppBtn").addEventListener("click", function(){
+    closeSheet(); set(K_NOTG, "1"); filtered("no_telegram"); showNoTelegram(true);
+  });
 
-  if (isInApp) {
-    var notice = document.getElementById("inAppNotice");
-    if (notice) {
-      if (isIOS) document.getElementById("inAppMenuHint").textContent = "•••";
-      notice.style.display = "block";
-    }
+  /* ---- 5. Telegram app kholna. t.me web link kabhi use nahi hota ---- */
+  var attempt = null, leaving = false;
+  function openTelegram(){
+    var q = "join?invite=" + INVITE_PARTS.join("");
+    var me = attempt = { at: Date.now() };
+    setTimeout(function(){
+      if (attempt === me && document.visibilityState === "visible") { filtered("app_not_opened"); showNoTelegram(false); }
+    }, APP_WAIT_MS);
     if (isAndroid) {
-      // Telegram app seedha khulega (SAHI invite code ke saath);
-      // app na ho to normal t.me link par fallback
-      var intentLink = "intent://join?invite=" + INVITE +
-        "#Intent;scheme=tg;package=org.telegram.messenger;" +
-        "S.browser_fallback_url=" + encodeURIComponent(TELEGRAM_LINK) + ";end";
-      btns.forEach(function(b){ if (b) b.setAttribute("href", intentLink); });
+      // App na ho to Android khud isi page par #notg ke saath wapas bhejta hai
+      var back = location.href.split("#")[0] + "#notg";
+      location.href = "intent://" + q + "#Intent;scheme=tg;S.browser_fallback_url=" + encodeURIComponent(back) + ";end";
+    } else {
+      location.href = "tg://" + q;
+    }
+  }
+
+  /* ---- 6. Lead sirf tab, jab Telegram sach me khul gaya (page background me chala gaya) ---- */
+  function onHidden(){
+    if (document.visibilityState !== "hidden" || leaving || !attempt) return;
+    var late = Date.now() - attempt.at > LATE_OPEN_MS;
+    attempt = null;
+    if (late) return;
+    set(K_OPENS, JSON.stringify(opens().concat(Date.now())));
+    var last = parseInt(get(K_LEAD) || "0", 10);
+    if (Date.now() - last < WINDOW_MS) filtered("duplicate");
+    else {
+      set(K_LEAD, String(Date.now()));
+      if (typeof fbq === "function") fbq("track", LEAD_EVENT, { content_name: "Learn with Trader Gautam Jha", content_category: "Telegram Join" });
+    }
+    $("noTg").hidden = true; refresh();
+  }
+  document.addEventListener("visibilitychange", onHidden);
+  window.addEventListener("pagehide", function(){ leaving = true; });   // page band/reload = Telegram khulna nahi
+  window.addEventListener("pageshow", function(){ leaving = false; });
+  // Page par dobara touch = Telegram nahi khula, purani koshish cancel
+  document.addEventListener("pointerdown", function(){ if (attempt && Date.now() - attempt.at > APP_WAIT_MS) attempt = null; }, true);
+
+  function checkFallback(){
+    if (location.hash !== "#notg") return false;
+    attempt = null; set(K_NOTG, "1");
+    try { history.replaceState(null, "", location.href.split("#")[0]); } catch(e){}
+    filtered("no_telegram"); showNoTelegram(true);
+    return true;
+  }
+  window.addEventListener("hashchange", checkFallback);
+
+  /* ---- Start ---- */
+  if (!checkFallback()) {
+    if (blocked || get(K_NOTG)) refresh();
+    else {
+      lock("Checking…");
+      var seen = 0, last = Date.now(), t = setInterval(function(){
+        var n = Date.now();
+        if (document.visibilityState === "visible") seen += Math.min(n - last, 500);
+        last = n;
+        if (seen >= MIN_VISIBLE_MS) { clearInterval(t); refresh(); }
+      }, 250);
     }
   }
 })();
